@@ -1,0 +1,67 @@
+{
+  "navbar": {
+    "nav_cta": "Começar Agora"
+  },
+  "hero": {
+    "hero_title": "Viva a Paixão do Futebol Brasileiro",
+    "hero_subtitle": "Conecte-se com a emoção do futebol brasileiro como nunca antes. Estatísticas em tempo real, análises profundas e uma comunidade apaixonada.",
+    "hero_cta_primary": "Começar Agora",
+    "hero_cta_secondary": "Saber Mais",
+    "hero_stat_users": "Usuários Ativos",
+    "hero_stat_matches": "Partidas Cobertas",
+    "hero_stat_accuracy": "Precisão"
+  },
+  "features": {
+    "features_title": "Por Que Escolher CryptoPag?",
+    "features_subtitle": "Tudo que você precisa para viver o futebol brasileiro intensamente",
+    "feature1_title": "Dados em Tempo Real",
+    "feature1_desc": "Acompanhe estatísticas ao vivo, placar instantâneo e análises detalhadas de cada partida do campeonato brasileiro.",
+    "feature2_title": "Análises Profissionais",
+    "feature2_desc": "Receba análises detalhadas de especialistas, previsões precisas e insights exclusivos sobre cada jogo.",
+    "feature3_title": "Comunidade Vibrante",
+    "feature3_desc": "Conecte-se com milhares de torcedores apaixonados, compartilhe opiniões e participe de discussões emocionantes.",
+    "feature4_title": "Interface Intuitiva",
+    "feature4_desc": "Navegue facilmente em uma plataforma moderna e responsiva, otimizada para todos os dispositivos."
+  },
+  "howItWorks": {
+    "how_title": "Como Funciona",
+    "how_subtitle": "Comece sua jornada em apenas 3 passos simples",
+    "step1_title": "Cadastre-se Gratuitamente",
+    "step1_desc": "Crie sua conta em segundos com apenas seu e-mail. Sem taxas, sem complicações.",
+    "step2_title": "Escolha Seu Time",
+    "step2_desc": "Selecione seus times favoritos e personalize sua experiência para receber conteúdo relevante.",
+    "step3_title": "Aproveite a Paixão",
+    "step3_desc": "Acesse dados exclusivos, participe da comunidade e viva cada momento do futebol brasileiro."
+  },
+  "stats": {
+    "stat1_text": "Torcedores Conectados",
+    "stat2_text": "Partidas Analisadas",
+    "stat3_text": "% Taxa de Precisão",
+    "stat4_text": "Avaliação dos Usuários"
+  },
+  "testimonials": {
+    "testimonials_title": "O Que Dizem Nossos Usuários",
+    "testimonial1_text": "Melhor plataforma para acompanhar o Brasileirão! As estatísticas são incríveis e a comunidade é muito engajada.",
+    "testimonial1_name": "Ricardo Silva",
+    "testimonial1_title": "Torcedor do Flamengo",
+    "testimonial2_text": "Análises profundas e dados em tempo real. Não consigo mais acompanhar os jogos sem o CryptoPag!",
+    "testimonial2_name": "Maria Santos",
+    "testimonial2_title": "Torcedora do Palmeiras",
+    "testimonial3_text": "Interface simples e intuitiva. Consigo encontrar tudo que preciso rapidamente. Recomendo muito!",
+    "testimonial3_name": "Carlos Oliveira",
+    "testimonial3_title": "Torcedor do Corinthians"
+  },
+  "cta": {
+    "cta_title": "Pronto Para Viver a Paixão?",
+    "cta_subtitle": "Junte-se a milhares de torcedores e transforme sua experiência com o futebol brasileiro",
+    "cta_placeholder": "Seu melhor e-mail",
+    "cta_button": "Começar Gratuitamente",
+    "cta_note": "✓ Grátis para sempre · ✓ Sem cartão de crédito · ✓ Cancele quando quiser"
+  },
+  "footer": {
+    "footer_description": "Conectando torcedores com a paixão do futebol brasileiro através de dados e comunidade.",
+    "footer_copyright": "© 2026 CryptoPag. Todos os direitos reservados."
+  }
+}
+
+

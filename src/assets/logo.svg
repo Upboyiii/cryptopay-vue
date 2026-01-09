@@ -1,0 +1,19 @@
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle -->
+  <circle cx="35" cy="40" r="25" stroke="#3C4564" stroke-width="4" fill="none"/>
+  <circle cx="35" cy="40" r="25" stroke="#FF9B9B" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+  
+  <!-- Cross pattern (football) -->
+  <line x1="35" y1="18" x2="35" y2="62" stroke="#3C4564" stroke-width="2"/>
+  <line x1="13" y1="40" x2="57" y2="40" stroke="#3C4564" stroke-width="2"/>
+  
+  <!-- Pink accent -->
+  <path d="M 20 25 Q 35 32 50 25" stroke="#FF9B9B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 20 55 Q 35 48 50 55" stroke="#FF9B9B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="75" y="38" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#3C4564">CryptoPag</text>
+  <text x="75" y="55" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#FF9B9B">Futebol Brasileiro</text>
+</svg>
+
+

@@ -1,0 +1,67 @@
+{
+  "navbar": {
+    "nav_cta": "Get Started"
+  },
+  "hero": {
+    "hero_title": "Experience Brazilian Football Passion",
+    "hero_subtitle": "Connect with the excitement of Brazilian football like never before. Real-time statistics, in-depth analysis, and a passionate community.",
+    "hero_cta_primary": "Get Started",
+    "hero_cta_secondary": "Learn More",
+    "hero_stat_users": "Active Users",
+    "hero_stat_matches": "Matches Covered",
+    "hero_stat_accuracy": "Accuracy"
+  },
+  "features": {
+    "features_title": "Why Choose CryptoPag?",
+    "features_subtitle": "Everything you need to experience Brazilian football intensely",
+    "feature1_title": "Real-Time Data",
+    "feature1_desc": "Follow live statistics, instant scores, and detailed analysis of every Brazilian championship match.",
+    "feature2_title": "Professional Analysis",
+    "feature2_desc": "Receive detailed expert analysis, accurate predictions, and exclusive insights about each game.",
+    "feature3_title": "Vibrant Community",
+    "feature3_desc": "Connect with thousands of passionate fans, share opinions, and participate in exciting discussions.",
+    "feature4_title": "Intuitive Interface",
+    "feature4_desc": "Navigate easily on a modern and responsive platform, optimized for all devices."
+  },
+  "howItWorks": {
+    "how_title": "How It Works",
+    "how_subtitle": "Start your journey in just 3 simple steps",
+    "step1_title": "Sign Up For Free",
+    "step1_desc": "Create your account in seconds with just your email. No fees, no complications.",
+    "step2_title": "Choose Your Team",
+    "step2_desc": "Select your favorite teams and personalize your experience to receive relevant content.",
+    "step3_title": "Enjoy The Passion",
+    "step3_desc": "Access exclusive data, join the community, and experience every moment of Brazilian football."
+  },
+  "stats": {
+    "stat1_text": "Connected Fans",
+    "stat2_text": "Analyzed Matches",
+    "stat3_text": "% Accuracy Rate",
+    "stat4_text": "User Rating"
+  },
+  "testimonials": {
+    "testimonials_title": "What Our Users Say",
+    "testimonial1_text": "Best platform to follow the Brazilian Championship! The statistics are amazing and the community is very engaged.",
+    "testimonial1_name": "Ricardo Silva",
+    "testimonial1_title": "Flamengo Fan",
+    "testimonial2_text": "Deep analysis and real-time data. I can no longer follow the games without CryptoPag!",
+    "testimonial2_name": "Maria Santos",
+    "testimonial2_title": "Palmeiras Fan",
+    "testimonial3_text": "Simple and intuitive interface. I can find everything I need quickly. Highly recommend!",
+    "testimonial3_name": "Carlos Oliveira",
+    "testimonial3_title": "Corinthians Fan"
+  },
+  "cta": {
+    "cta_title": "Ready To Live The Passion?",
+    "cta_subtitle": "Join thousands of fans and transform your Brazilian football experience",
+    "cta_placeholder": "Your best email",
+    "cta_button": "Start For Free",
+    "cta_note": "✓ Free forever · ✓ No credit card · ✓ Cancel anytime"
+  },
+  "footer": {
+    "footer_description": "Connecting fans with the passion of Brazilian football through data and community.",
+    "footer_copyright": "© 2026 CryptoPag. All rights reserved."
+  }
+}
+
+
