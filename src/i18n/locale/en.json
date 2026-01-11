@@ -1,0 +1,118 @@
+{
+  "components": {
+    "firstPart": {
+      "462772-0": "Make",
+      "462772-1": "payment",
+      "462772-2": "touch away",
+      "462772-3": "No matter where you are in the world, no matter what fiat or crypto you hold, payment has never been easier",
+      "462772-4": "Install APK",
+      "462772-5": "Shop at all places that accept master cards",
+      "462772-6": "测试环境https://file.BeeXpay.cc/app/BeeXpay.apk"
+    },
+    "secondPart": {
+      "561361-0": "Registration",
+      "561361-1": "Registration is easy with an email address",
+      "561361-2": "KYC",
+      "561361-3": "It only takes 2 minutes to complete the process as directed",
+      "561361-4": "Safe to use",
+      "561361-5": "After applying for a card to spend, the APP keeps you in control of your finances",
+      "561361-6": "Convenient storage",
+      "561361-7": "manage your assets",
+      "561361-8": "Manage your assets through our app and make payments with your card at any time.\nSupport a variety of funds and cryptocurrency types for your daily consumption.",
+      "561361-9": "Pay with crypto",
+      "561361-10": "Apply a CryptoPag card with crypto.\nUse a secure crypto card.\nPay at millions of online merchants.",
+      "561361-11": "What is a crypto card?",
+      "561361-12": "A crypto card is a temporary digital payment card that can be used for online purchases. \nWhen you apply the card, the cryptocurrency is converted to USD. \nThe assets can be used immediately where you want.",
+      "561361-13": "Consumption without boundaries, open up new markets",
+      "561361-14": "Expand your business with a card program that accepts digital assets and fiat currencies without any spending limits. ",
+      "561361-15": "\nTake your card program wherever you want. Use our influence to extend your reach beyond regions, countries and time zones."
+    },
+    "thirdPart": {
+      "170720-0": "Building a digital ecosystem with customers",
+      "170720-1": "Web3 connects with traditional banking through CryptoPag to transform assets into payments.",
+      "170720-2": "Payment intermediary",
+      "170720-3": "Payment intermediary can scale globally without increasing overheads.",
+      "170720-4": "Digital Marketing",
+      "170720-5": "Scale quickly and manage customers' accounts with maximum operational efficiency.",
+      "170720-6": "Private",
+      "170720-7": "CryptoPag protects your personal information from merchants.",
+      "170720-8": "Secure",
+      "170720-9": "All data is encrypted and CryptoPag is not a managed service.",
+      "170720-10": "Efficient",
+      "170720-11": "Recharge and trade in real time and easily.",
+      "170720-12": "CryptoPag Card",
+      "170720-13": "Seamless connection between \"crypto assets\" and \"fiat assets\"; Support global online payment and offline consumption",
+      "170720-14": "Install APK"
+    },
+    "footer": {
+      "342292-0": "Privacy Policy",
+      "342292-1": "Terms and Conditions"
+    },
+    "header": {
+      "277034-0": "Technical Support"
+    },
+    "navbar": {
+      "nav_cta": "Get Started"
+    },
+    "hero": {
+      "hero_title": "Experience Brazilian Football Passion",
+      "hero_subtitle": "Connect with the excitement of Brazilian football like never before. Real-time statistics, in-depth analysis, and a passionate community.",
+      "hero_cta_primary": "Get Started",
+      "hero_cta_secondary": "Learn More",
+      "hero_stat_users": "Active Users",
+      "hero_stat_matches": "Matches Covered",
+      "hero_stat_accuracy": "Accuracy"
+    },
+    "features": {
+      "features_title": "Why Choose CryptoPag?",
+      "features_subtitle": "Everything you need to experience Brazilian football intensely",
+      "feature1_title": "Real-Time Data",
+      "feature1_desc": "Follow live statistics, instant scores, and detailed analysis of every Brazilian championship match.",
+      "feature2_title": "Professional Analysis",
+      "feature2_desc": "Receive detailed expert analysis, accurate predictions, and exclusive insights about each game.",
+      "feature3_title": "Vibrant Community",
+      "feature3_desc": "Connect with thousands of passionate fans, share opinions, and participate in exciting discussions.",
+      "feature4_title": "Intuitive Interface",
+      "feature4_desc": "Navigate easily on a modern and responsive platform, optimized for all devices."
+    },
+    "howItWorks": {
+      "how_title": "How It Works",
+      "how_subtitle": "Start your journey in just 3 simple steps",
+      "step1_title": "Sign Up For Free",
+      "step1_desc": "Create your account in seconds with just your email. No fees, no complications.",
+      "step2_title": "Choose Your Team",
+      "step2_desc": "Select your favorite teams and personalize your experience to receive relevant content.",
+      "step3_title": "Enjoy The Passion",
+      "step3_desc": "Access exclusive data, join the community, and experience every moment of Brazilian football."
+    },
+    "stats": {
+      "stat1_text": "Connected Fans",
+      "stat2_text": "Analyzed Matches",
+      "stat3_text": "% Accuracy Rate",
+      "stat4_text": "User Rating"
+    },
+    "testimonials": {
+      "testimonials_title": "What Our Users Say",
+      "testimonial1_text": "Best platform to follow the Brazilian Championship! The statistics are amazing and the community is very engaged.",
+      "testimonial1_name": "Ricardo Silva",
+      "testimonial1_title": "Flamengo Fan",
+      "testimonial2_text": "Deep analysis and real-time data. I can no longer follow the games without CryptoPag!",
+      "testimonial2_name": "Maria Santos",
+      "testimonial2_title": "Palmeiras Fan",
+      "testimonial3_text": "Simple and intuitive interface. I can find everything I need quickly. Highly recommend!",
+      "testimonial3_name": "Carlos Oliveira",
+      "testimonial3_title": "Corinthians Fan"
+    },
+    "cta": {
+      "cta_title": "Ready To Live The Passion?",
+      "cta_subtitle": "Join thousands of fans and transform your Brazilian football experience",
+      "cta_placeholder": "Your best email",
+      "cta_button": "Start For Free",
+      "cta_note": "✓ Free forever · ✓ No credit card · ✓ Cancel anytime"
+    },
+    "footer": {
+      "footer_description": "Connecting fans with the passion of Brazilian football through data and community.",
+      "footer_copyright": "© 2026 CryptoPag. All rights reserved."
+    }
+  }
+}

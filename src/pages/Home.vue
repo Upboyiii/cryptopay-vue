@@ -1,43 +1,31 @@
 <template>
-  <div class="home-page">
-    <Navbar />
-    <Hero />
-    <Features />
-    <HowItWorks />
-    <Stats />
-    <CTA />
-    <Footer />
+  <div>
+    <headerPart />
+    <firstPart />
+    <secondPart />
+    <thirdPart />
+    <footerPart />
   </div>
 </template>
 
 <script>
-import Navbar from '@/components/Navbar.vue'
-import Hero from '@/components/Hero.vue'
-import Features from '@/components/Features.vue'
-import HowItWorks from '@/components/HowItWorks.vue'
-import Stats from '@/components/Stats.vue'
-import CTA from '@/components/CTA.vue'
-import Footer from '@/components/Footer.vue'
+import headerPart from "../components/Header.vue";
+import firstPart from "../components/FirstPart.vue";
+import secondPart from "../components/SecondPart.vue";
+import thirdPart from "../components/ThirdPart.vue";
+import footerPart from "../components/FooterPart.vue";
 
 export default {
-  name: 'Home',
+  name: "Home",
   components: {
-    Navbar,
-    Hero,
-    Features,
-    HowItWorks,
-    Stats,
-    CTA,
-    Footer
-  }
-}
+    headerPart,
+    firstPart,
+    secondPart,
+    thirdPart,
+    footerPart,
+  },
+  methods: {},
+};
 </script>
 
-<style scoped>
-.home-page {
-  width: 100%;
-  min-height: 100vh;
-}
-</style>
-
-
+<style></style>

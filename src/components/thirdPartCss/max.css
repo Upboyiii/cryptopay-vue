@@ -1,0 +1,241 @@
+@media screen and (min-width: 1192px) {
+  .page-contain {
+    max-width: 1200px;
+    height: 1000px;
+    margin: auto;
+  }
+  .title {
+    font-family: PingFangTC-Medium;
+    font-size: 49px;
+    color: #1f211f;
+    letter-spacing: 0;
+    text-align: center;
+    font-weight: 500;
+  }
+  .blank-contain {
+    margin-top: 64px;
+    margin-bottom: 127px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .blanks {
+    text-align: left;
+    padding: 70px 38px;
+    width: 363px;
+    height: 274px;
+    box-sizing: border-box;
+    background: #026a64;
+    border-radius: 18px;
+  }
+  .tip1 {
+    font-family: PingFangTC-Regular;
+    font-size: 35px;
+    color: #ffffff;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+
+  .tip2 {
+    margin-top: 30px;
+    font-family: PingFangTC-Regular;
+    font-size: 19px;
+    color: #ffffff;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+  .tip1-us {
+    font-family: PingFangTC-Regular;
+    font-size: 25px;
+    color: #ffffff;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+  .tip2-us {
+    margin-top: 30px;
+    font-family: PingFangTC-Regular;
+    font-size: 18px;
+    color: #ffffff;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+  .btn {
+    text-align: center;
+    width: 127px;
+    /* padding: 11px 25px; */
+    height: 49px;
+    line-height: 49px;
+    margin-top: 34px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.41);
+    border-radius: 30px;
+    font-family: PingFangTC-Regular;
+    font-size: 19px;
+    color: #ffffff;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+  .blanks-second {
+    display: flex;
+  }
+  .blanks-second-left {
+    width: 64px;
+    margin-right: 24px;
+  }
+  .last-second {
+    padding-right: 80px;
+  }
+  .blanks-second img {
+    height: 64px;
+    margin-right: 24px;
+  }
+  .second-right {
+    /* display: flex; */
+    text-align: left;
+  }
+  .second-title {
+    font-family: PingFangSC-Regular;
+    font-size: 24px;
+    color: #000000;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+  .second-tip {
+    margin-top: 6px;
+    font-family: PingFangSC-Regular;
+    font-size: 12px;
+    color: #000000;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+  .download-contain {
+    position: relative;
+  }
+  .download-contain .bg-img {
+    width: 100%;
+  }
+  .info-contain {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: left;
+    padding-left: 70px;
+    padding-top: 207px;
+    box-sizing: border-box;
+  }
+  .info-title {
+    font-family: Gellix-Bold;
+    font-size: 56px;
+    color: #ffffff;
+    letter-spacing: 0;
+    line-height: 64px;
+    font-weight: 700;
+  }
+  .info-tip {
+    width: 60%;
+    margin-top: 29px;
+    font-family: PingFangSC-Regular;
+    font-size: 19px;
+    color: #ffffff;
+    letter-spacing: 0;
+    line-height: 28px;
+    font-weight: 400;
+  }
+  .info-btn {
+    margin-top: 60px;
+    display: flex;
+  }
+  .right-contain-tip3 {
+    margin-right: 16px;
+    text-align: center;
+    width: 146px;
+    padding: 12px 0;
+    margin-top: 24px;
+    border-radius: 8px;
+    font-family: PingFangTC-Medium;
+    font-size: 15px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 12px;
+    letter-spacing: 0;
+    line-height: 22px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .btn-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .right-contain-tip4 {
+    text-align: center;
+    width: 146px;
+    padding: 12px 0;
+    margin-top: 24px;
+    border-radius: 8px;
+    font-family: PingFangTC-Medium;
+    font-size: 15px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 12px;
+    letter-spacing: 0;
+    line-height: 22px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .and-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .and-btn img {
+    height: 24px;
+    width: 24px;
+  }
+  .ios-tip01 {
+    text-align: left;
+    font-family: PingFangSC-Medium;
+    font-size: 8px;
+    font-weight: 500;
+    line-height: 15px;
+  }
+  .ios-tip02 {
+    font-family: PingFangSC-Semibold;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 15px;
+  }
+
+  .hover1 {
+    background: rgba(255, 255, 255, 0.9);
+  }
+  .hover2 {
+    background: rgba(255, 255, 255, 0.9);
+  }
+
+  .btn-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 6px;
+  }
+  .ios-title1 {
+    font-size: 10px;
+    line-height: 10px;
+    text-align: left;
+  }
+  .ios-title2 {
+    margin-top: 2px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;
+    text-align: left;
+  }
+}

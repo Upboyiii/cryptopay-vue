@@ -1,0 +1,112 @@
+@media screen and (min-width: 1192px) {
+  .page-contain {
+    max-width: 1200px;
+    height: 100%;
+    margin: auto;
+    margin-top: 126px;
+  }
+
+  .step-contain {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 141px;
+  }
+  .step-box {
+    text-align: center;
+    height: 290px;
+    width: 32%;
+    background: #f1f6f2;
+    border-radius: 16px;
+  }
+  .step {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    margin: 40px auto 0;
+    /* border: 1px solid #14eb91; */
+    border-radius: 12px;
+    font-family: CregisTextPro-Bold;
+    font-size: 40px;
+    letter-spacing: 0;
+    text-align: center;
+    /* line-height: 48px; */
+    font-weight: 700;
+  }
+  .step01 {
+    border: 1px solid #14eb91;
+    color: #00be78;
+  }
+  .step02 {
+    border: 1px solid #6937f5;
+
+    color: #6937f5;
+  }
+  .step03 {
+    border: 1px solid #eb9114;
+
+    color: #eb9114;
+  }
+  .step-title {
+    font-family: PingFangSC-Semibold;
+    font-size: 32px;
+    color: #1f211f;
+    letter-spacing: 0;
+    line-height: 40px;
+    font-weight: 600;
+    margin-top: 30px;
+  }
+  .step-tip {
+    margin: 0 auto;
+    font-family: PingFangSC-Regular;
+    font-size: 13px;
+    color: rgba(31, 33, 31, 0.6);
+    letter-spacing: 0;
+    text-align: center;
+    line-height: 18px;
+    font-weight: 400;
+    margin-top: 16px;
+    max-width: 280px;
+  }
+
+  /* .title {
+  margin-bottom: 64px;
+  font-family: PingFangTC-Medium;
+  font-size: 49px;
+  color: #1f211f;
+  letter-spacing: 0;
+  text-align: center;
+  font-weight: 500;
+} */
+  .phone-contain {
+    display: none;
+  }
+  .contain {
+    margin-bottom: 126px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contain img {
+    height: 341px;
+  }
+  .tip-contain {
+    width: 450px;
+    text-align: left;
+  }
+  .tip1 {
+    font-family: PingFangSC-Medium;
+    font-size: 40px;
+    color: #333333;
+    letter-spacing: 0;
+    font-weight: 500;
+  }
+  .tip2 {
+    margin-top: 26px;
+    font-family: PingFangSC-Regular;
+    font-size: 19px;
+    color: #333333;
+    letter-spacing: 0;
+    font-weight: 400;
+    white-space: pre-line;
+  }
+}

@@ -1,0 +1,133 @@
+@media screen and (min-width: 840px) and (max-width: 1192px) {
+  .footer-wrapper {
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .footer-container {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 40px 24px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .footer-logo-section {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .footer-logo {
+    width: 140px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  .footer-section {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .footer-section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #111827;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 14px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 13px;
+    color: #4b5563;
+  }
+
+  .footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    text-decoration: none;
+    color: #4b5563;
+    transition: color 0.2s;
+  }
+
+  .footer-contact-item:hover {
+    color: #8b3a3a;
+  }
+
+  .footer-icon {
+    width: 14px;
+    height: 14px;
+    color: #8b3a3a;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .footer-icon-pin {
+    margin-top: 3px;
+  }
+
+  .footer-address {
+    font-style: normal;
+    line-height: 1.6;
+    color: #4b5563;
+    font-size: 13px;
+  }
+
+  .footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 13px;
+  }
+
+  .footer-link {
+    color: #4b5563;
+    text-decoration: none;
+    transition: color 0.2s;
+    width: fit-content;
+  }
+
+  .footer-link:hover {
+    color: #8b3a3a;
+  }
+
+  .footer-copyright {
+    border-top: 1px solid #e5e7eb;
+    margin-top: 28px;
+    padding-top: 20px;
+  }
+
+  .footer-copyright-text {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+  }
+
+  .footer-disclaimer {
+    border-top: 1px solid #f3f4f6;
+    margin-top: 20px;
+    padding-top: 20px;
+  }
+
+  .footer-disclaimer-text {
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.6;
+    text-align: justify;
+  }
+
+  .footer-disclaimer-title {
+    font-weight: 600;
+    color: #6b7280;
+  }
+}

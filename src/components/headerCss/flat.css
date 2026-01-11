@@ -1,0 +1,48 @@
+@media screen and (min-width: 600px) and (max-width: 839px) {
+  .background-contain {
+    background-color: #000000;
+  }
+  .header-block {
+    height: 108px;
+    width: 100%;
+  }
+  .home-page {
+    z-index: 999;
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 15px 20px 15px;
+    margin: auto;
+  }
+  .header {
+    max-width: 480px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .header img {
+    height: 40px;
+  }
+  .header-btn-contain {
+  }
+  .el-dropdown-link{
+    cursor: pointer;
+    color: #ffffff;
+  }
+  .header-btn1 {
+    font-family: PingFangSC-Medium;
+    font-size: 17px;
+    color: #ffffff;
+    letter-spacing: 0;
+    line-height: 24px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .header-btn2 {
+    display: none;
+  }
+}

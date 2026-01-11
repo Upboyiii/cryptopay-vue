@@ -1,0 +1,46 @@
+@media screen and (max-width: 599px) {
+  .background-contain {
+    background-color: #000000;
+  }
+  .header-block {
+    height: 108px;
+    width: 100%;
+  }
+  .home-page {
+    z-index: 999;
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    /* width: 100%; */
+    padding: 15px 20px 15px;
+    margin: auto;
+  }
+  .header {
+    /* width: 100%; */
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .header img {
+    height: 35px;
+  }
+  .el-dropdown-link{
+    cursor: pointer;
+    color: #ffffff;
+  }
+  .header-btn1 {
+    font-family: PingFangSC-Medium;
+    font-size: 17px;
+    color: #ffffff;
+    letter-spacing: 0;
+    line-height: 24px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .header-btn2 {
+    display: none;
+  }
+}
